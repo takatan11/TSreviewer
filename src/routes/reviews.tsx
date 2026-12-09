@@ -121,7 +121,7 @@ reviews.get("/edit-review",async(c)=>{
   .select("class_name")
   .eq("id",review.subject_id)
   .maybeSingle();
-  const subjectName=subject?.class_name ?? "";//パンくずと削除後の戻り先に使う授業名
+  const subjectName=subject?.class_name ?? "";
   return c.html(
     <Layout title="レビュー編集" user={user}>
       <Breadcrumb items={[{ label: "ホーム", href: "/" }, { label: subjectName, href: `/subject/${encodeURIComponent(subjectName)}` }, { label: "レビュー編集" }]} />
