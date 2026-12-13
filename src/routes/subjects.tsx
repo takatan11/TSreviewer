@@ -187,8 +187,8 @@ subjects.get('/new-class',async(c)=>{
         </div>
         <p id="name-error" class="field-error"></p>
         <div>
-          <label for="about">授業概要</label>
-          <input type='text' id="class_about" name='class_about' placeholder='概要を入力してください'></input>
+          <label for="class_about">授業概要</label>
+          <textarea id="class_about" name="class_about" class="form-control" placeholder="概要を入力してください"></textarea>
         </div>
         <p id="about-error" class="field-error"></p>
         <div>

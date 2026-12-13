@@ -756,7 +756,7 @@ export const css = `
   .detail-text { margin: 0; }
   .detail-text a { color: var(--accent); font-weight: 500; margin-left: 0.4rem; }
   /* 授業の情報：属性はラベル付きの項目として並べる（読むだけの表示なので枠やボタン風の見た目は付けない） */
-  .info-about { margin-bottom: 1rem; }
+  .info-about { margin-bottom: 1rem; white-space: pre-wrap; overflow-wrap: anywhere; }
   .info-list { margin: 0; border-top: 1px solid var(--border); }
   .info-row {
     display: grid;
